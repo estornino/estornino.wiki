@@ -20,15 +20,21 @@ Estornino is a rust project, the reason is it's managed code for handling all ki
 ![HR-draft-0 1](https://user-images.githubusercontent.com/53363235/64900419-f6032700-d645-11e9-8fb5-31f9aa928c94.png)
 (Architecture figure)
 
-##### categories:
+# Operator
+## ADAS operators:
    The following operations to the target vehicles could be defined:
-###### Acceleration
-###### Turning
-###### Braking
-###### Signaling
-###### Horn
-###### Air Condition
-###### Entertainment 
-###### Window (brush)
-###### Extended Interface 
-## reference
+### Acceleration
+### Turning
+### Braking
+### Signaling
+### Horn
+### Air Condition
+### Entertainment 
+### Window (brush)
+### Extended Interface 
+
+## Robot system
+## Medical Equipment
+## Drone
+### 
+# reference
