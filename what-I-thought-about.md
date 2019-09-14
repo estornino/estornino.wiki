@@ -21,7 +21,7 @@ Towards the equipment including vehicle, industry robot, drone, medical machines
 
 (Topology figure - To be added)
 
-![HR-draft-0 1](https://user-images.githubusercontent.com/53363235/64900419-f6032700-d645-11e9-8fb5-31f9aa928c94.png)
+![HR-draft-0 1](https://user-images.githubusercontent.com/53363235/64900951-79724780-d649-11e9-800a-71692ecfa3e1.png)
 (Architecture figure)
 
 # Operator
